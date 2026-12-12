@@ -1,13 +1,13 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:374151&height=210&section=header&text=Pulkit%20Sharma&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Product%20Engineer&descAlignY=60&descColor=ffffff&descSize=18"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:374151&height=210&section=header&text=Pulkit%20Sharma&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descColor=ffffff&descSize=18"
   width="100%"
   alt="Pulkit Sharma"
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=750&color=58A6FF&center=true&vCenter=true&width=500&height=45&lines=Full-Stack+Developer;AI%2FML+Enthusiast;System+Design"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=750&color=58A6FF&center=true&vCenter=true&width=500&height=45&lines=Full-Stack+Developer;AI%2FML+Enthusiast"
   alt="Typing Animation"
 />
 
